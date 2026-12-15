@@ -4,7 +4,7 @@ uvicorn[standard]~=0.38.0    # 0.38.0+ is tested on 3.13+ :contentReference[oaic
 starlette~=0.49.3
 
 # Imaging / plotting / numerics
-Pillow~=12.0.0               # 11.x is the first line that officially supports Python 3.13 :contentReference[oaicite:2]{index=2}
+Pillow~=13.0.0               # 11.x is the first line that officially supports Python 3.13 :contentReference[oaicite:2]{index=2}
 numpy                        # NumPy 2.x supports 3.13; leave unpinned so SciPy can choose compatible version :contentReference[oaicite:3]{index=3}
 scipy>=1.14.1                # 1.14.1 adds Python 3.13 wheels; 1.15.x adds free-threaded support :contentReference[oaicite:4]{index=4}
 matplotlib
